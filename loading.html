@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      margin: 0;
+      background: #1e1e1e; /* fallback background color */
+      font-family: "Roboto Condensed", Arial, sans-serif;
+      color: #fff;
+    }
+    #container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+    #content {
+      background-color: rgba(0, 0, 0, 0.75);
+      padding: 30px 40px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 0 15px rgba(0,0,0,0.8);
+      max-width: 800px;
+      width: 100%;
+    }
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 15px;
+      color: #ffcc00;
+    }
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+      margin: 10px 0;
+    }
+    .tip {
+      font-style: italic;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div id="container">
+    <div id="content">
+      <h1>🌮 Welcome to Nacho Nation 🌮</h1>
+      <p>1.5× Gather • Spicy Raids • Active Admins</p>
+      <p id="tip" class="tip"></p>
+      <p>Join our Discord: <b>discord.gg/YOURINVITE</b></p>
+    </div>
+  </div>
+
+  <script>
+    const tips = [
+      "No floor tacos. Eat responsibly.",
+      "Guac is life… but costs extra.",
+      "Cheese before raids — it’s the meta.",
+      "Spicy raids incoming. Bring milk.",
+      "Meat up at outpost. Bring salsa.",
+      "Respect the rules or the tacos bite back.",
+      "Beware of burrito bandits.",
+      "More loot, less lettuce.",
+      "Hot sauce increases raid damage by 15% (not really).",
+      "Always check crates — might be a taco in there."
+    ];
+    document.getElementById("tip").textContent =
+      tips[Math.floor(Math.random() * tips.length)];
+  </script>
+</body>
+</html>
